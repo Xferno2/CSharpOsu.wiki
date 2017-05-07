@@ -1,1 +1,1 @@
-Welcome to the CSharpOsu wiki!
+Welcome to the CSharpOsu Documentation!
