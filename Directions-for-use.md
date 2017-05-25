@@ -1,6 +1,6 @@
 There are 3 ways to add this library to your project:
 
-
+[test](#Header2)
 ### 1. Use the compiled DLL
 To use this library you must add a reference to the DLL file in your project (Project -> Add Reference -> Browse) and search for CSharpOsu.dll (can be found in the Debug folder of this project) and add it to your project.
 
