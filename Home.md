@@ -15,4 +15,9 @@ Coming soon.
 # Getting started
 ### osu!Api key
 Navigate to [osu!APi](https://osu.ppy.sh/p/api) and get your key from there.
+### Start writing code
+Open up your C# compiler(suggested: Visual Studio) and type this:
 
+```Csharp
+OsuClient osu = new OsuClient("x"); // x = Api key
+```
