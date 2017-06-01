@@ -11,3 +11,8 @@ To compile this project just open CsharpOsu.sln (in my case with Visual Studio) 
 
 3. Nuget
 Coming soon.
+
+### osu!Api key
+
+Navigate to [osu!APi](https://osu.ppy.sh/p/api) and get your key from there.
+
