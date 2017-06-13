@@ -7,7 +7,9 @@ There are 3 ways to add this library to your project:
 
 2. To compile the DLL just open CsharpOsu.sln and just build the project. You will get your DLL in the debug folder.
 
-3. N/A
+3. Use [Nuget](https://docs.microsoft.com/en-us/nuget/tools/package-manager-console) to get the library.
+
+[![Nuget](https://i.gyazo.com/b01edf11d69900d707d5fed3cad5081f.png)]()
 
 # Getting started
 ### osu!Api key
