@@ -1,4 +1,4 @@
-Welcome to the CSharpOsu Documentation!
+Welcome to the CSharpOsu how to use.
 
 # Directions of use
 There are 3 ways to add this library to your project:
